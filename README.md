@@ -31,7 +31,7 @@ The phone and desktop heads are still there: `src/TipCalc` targets `net11.0-andr
 2. **`src/TipCalc/TipCalc.csproj`** — targets moved from `net10.0-*` to `net11.0-*` and a plain `net11.0` target added (built as a library, so the web host can reference it).
 3. **`src/TipCalc/MauiProgram.cs`** — `CreateMauiApp` takes an optional `Action<MauiAppBuilder>` so a host can add
    its own setup. The phone heads call it with no argument, as before.
-4. **`src/TipCalc.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo` package and one line in
+4. **`src/TipCalc.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo.Maui` package and one line in
    `Program.cs`:
 
    ```csharp
